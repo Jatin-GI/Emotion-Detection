@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc\
+*.pyd
+.DS_Store
+*.log
+*.tmp
+
+test/
+test_subset/
+train/
+train_subset/
+yolo_dataset/
+segment-anything/

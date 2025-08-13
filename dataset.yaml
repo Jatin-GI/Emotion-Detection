@@ -1,0 +1,5 @@
+train: ./yolo_dataset/images/train_subset
+val: ./yolo_dataset/images/test_subset
+
+nc: 4 # number of classes
+names: ["fear", "happy", "neutral", "sad"]
